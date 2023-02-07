@@ -1,1 +1,1 @@
-About
+This is my first project coming out of my previous Computer Science course and I wanted to test my aptitude in JavaScript using a form that I enjoy, a fighting game. 
